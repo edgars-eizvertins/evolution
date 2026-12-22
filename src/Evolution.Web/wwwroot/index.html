@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Evolution</title>
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%23356b8c'/><path d='M5 14c5-6 9 1 14-3s7 0 9 3c0 9-6 15-12 15S5 23 5 14' fill='%2376984f'/></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div>
+    <h1 id="title">Evolution</h1>
+    <p id="climate"></p>
+  </div>
+  <dl>
+    <div><dt>Time</dt><dd id="year">–</dd></div>
+    <div><dt>Generation</dt><dd id="generation">–</dd></div>
+    <div><dt>Creatures</dt><dd id="creatures">–</dd></div>
+    <div><dt>Species</dt><dd id="speciesCount">–</dd></div>
+  </dl>
+  <button id="newPlanet">New planet</button>
+</header>
+<main>
+  <section id="stage">
+    <canvas id="map" tabindex="0" aria-label="Live map of the planet. Drag to move, scroll to zoom, click a creature to inspect it."></canvas>
+    <p id="notice" role="status" hidden></p>
+    <div id="zoom">
+      <button data-zoom="1.5" aria-label="Zoom in">+</button>
+      <button data-zoom="0.667" aria-label="Zoom out">−</button>
+    </div>
+    <div id="time" role="group" aria-label="Speed">
+      <button id="pause" aria-label="Pause" title="Pause (space)"></button>
+      <button data-speed="0" title="Key 1">1×</button>
+      <button data-speed="1" title="Key 2">4×</button>
+      <button data-speed="2" title="Key 3">40×</button>
+      <button data-speed="3" title="Key 4">400×</button>
+      <button data-speed="4" title="Key 5">Max</button>
+      <span id="rate"></span>
+    </div>
+  </section>
+  <aside>
+    <section id="detail" hidden></section>
+    <section id="list">
+      <h2>Species</h2>
+      <ul id="species"></ul>
+      <p id="rare"></p>
+    </section>
+  </aside>
+</main>
+<dialog id="planetDialog">
+  <form method="dialog">
+    <h2>Start a new planet</h2>
+    <p>Every number is a different world. This ends the current planet, but starting the same number again replays the same history.</p>
+    <label for="seed">Planet number, 1 to 999,999</label>
+    <div class="row"><input id="seed" type="number" min="1" max="999999" step="1" required><button type="button" id="random">Random</button></div>
+    <div class="row end"><button value="cancel" formnovalidate>Cancel</button><button value="start" class="main">Start planet</button></div>
+  </form>
+</dialog>
+<script type="module" src="app.js"></script>
+</body>
+</html>

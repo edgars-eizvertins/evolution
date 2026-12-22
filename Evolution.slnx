@@ -1,0 +1,10 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Evolution.Core/Evolution.Core.csproj" />
+    <Project Path="src/Evolution.Lab/Evolution.Lab.csproj" />
+    <Project Path="src/Evolution.Web/Evolution.Web.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Evolution.Tests/Evolution.Tests.csproj" />
+  </Folder>
+</Solution>
