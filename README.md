@@ -42,9 +42,8 @@ tuning. The full report is in `results/final.html`.
 
 That check started each planet with 300 creatures spread over 60 places. Life now starts with 10 in one
 place, which looks more natural. On the same 24 planets, **13 pass** with the new start (12 needed): 4 hit
-the creature cap, 4 lack a size range or meat eaters, and 3 have too few species. Results vary a lot by chance, so
-the drop from 18 may or may not be real. On 200 other planets, life
-never died out at the start.
+the creature cap, 4 lack a size range or meat eaters, and 3 have too few species. Results vary a lot by
+chance, so the drop from 18 may or may not be real. On 200 other planets, life never died out at the start.
 
 Known weak spots:
 
@@ -70,7 +69,8 @@ dotnet run -c Release --project src/Evolution.Lab -- 1 14 results/trial.json --t
 
 The arguments are: first seed, number of planets, output file. With an output file it also writes an
 HTML report next to it. `--ticks=N` stops early for a quick look (those planets show as "Unfinished"),
-`--founders=N` changes how many creatures life starts with, and `--no-climate` switches off the effect of temperature as a control experiment.
+`--founders=N` changes how many creatures life starts with, and `--no-climate` switches off the effect of
+temperature as a control experiment.
 
 ## How it works
 
